@@ -1,0 +1,10 @@
+{
+  "name": "magpie-fleet",
+  "version": "0.1.0",
+  "license": "MIT",
+  "engines": {"node": ">=24"},
+  "private": true,
+  "type": "module",
+  "scripts": {"start":"node server.ts", "check":"tsc --noEmit"},
+  "devDependencies": {"@types/node":"^24", "typescript":"^5.9"}
+}

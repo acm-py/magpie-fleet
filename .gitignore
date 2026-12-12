@@ -1,0 +1,14 @@
+node_modules/
+.env*
+*.env
+*.local.*
+config.json*
+.magpie-fleet/
+*.pem
+*.key
+*.log
+.npmrc
+.ssh/
+.codex/
+dist/
+.DS_Store

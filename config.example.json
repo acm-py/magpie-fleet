@@ -1,0 +1,7 @@
+{
+  "gateway": "hub.example.net:3425",
+  "nodes": [
+    {"name":"Hub", "region":"West", "host":"operator@hub.example.net", "cli":"codex", "magpie":"magpie"},
+    {"name":"Worker", "region":"East", "host":"dev@worker.example.net", "cli":"/usr/local/bin/codex"}
+  ]
+}
