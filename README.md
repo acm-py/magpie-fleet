@@ -4,6 +4,28 @@
 
 Fleet 通过非交互 SSH 调度中心节点和各工作节点。推理流量由节点直接发往中心网关，关闭 Fleet 后各 CLI 照常工作。
 
+## 界面预览
+
+### 机群总览（浅色主题）
+
+![机群总览](docs/screenshots/overview-light.png)
+
+### 节点与多智能体工作台
+
+![节点与多智能体工作台](docs/screenshots/nodes-workbench.png)
+
+### 中心网关供应商与全量模型管理
+
+![中心网关供应商](docs/screenshots/providers-hub.png)
+
+### 全局模型矩阵与路由组
+
+![模型与路由组](docs/screenshots/models-matrix.png)
+
+### 用量、额度与错误诊断（深色主题 · English）
+
+![用量与错误诊断](docs/screenshots/usage-dark.png)
+
 ## 核心特性（V2.0）
 
 - **机群总览与观测** 直接读取中心网关 `usage.jsonl` 与 `magpie quota --json`，展示 24h / 3d / 7d 请求趋势、成功率、TTFT P50 / P95、缓存命中率、供应商余额窗口与 4xx / 5xx 错误明细。
